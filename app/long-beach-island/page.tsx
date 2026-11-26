@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal on Long Beach Island, NJ. Same-day pickups in Beach Haven, Ship Bottom, Surf City, Barnegat Light and Harvey Cedars. Long Beach Island rental cleanouts, upfront pricing, fully insured. Call (609) 384-5223.";
+  "Junk removal on Long Beach Island, NJ. Same-day pickups in Beach Haven, Ship Bottom, Surf City, Barnegat Light and Harvey Cedars. Long Beach Island rental cleanouts, upfront pricing, fully insured. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

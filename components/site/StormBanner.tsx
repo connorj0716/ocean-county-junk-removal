@@ -17,12 +17,12 @@ export default function StormBanner() {
           </span>
         </p>
         <a
-          href="tel:+16093845223"
+          href="tel:+16097032115"
           onClick={() => window.gtag?.("event", "call_click", { event_category: "storm_banner" })}
           className="inline-flex items-center gap-2 rounded-lg bg-white text-[#0f2580] font-bold px-4 py-2 text-sm whitespace-nowrap"
         >
           <Phone className="h-4 w-4" />
-          Call (609) 384-5223
+          Call (609) 703-2115
         </a>
       </div>
     </aside>

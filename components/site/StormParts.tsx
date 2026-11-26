@@ -5,12 +5,12 @@ import { Phone } from "lucide-react";
 export function CallButton() {
   return (
     <a
-      href="tel:+16093845223"
+      href="tel:+16097032115"
       onClick={() => window.gtag?.("event", "call_click", { event_category: "storm_page" })}
       className="inline-flex items-center gap-2 rounded-lg bg-[#d4600f] hover:bg-[#b54e0a] text-white font-semibold px-6 py-3.5 text-base shadow-lg"
     >
       <Phone className="h-4 w-4" />
-      Call (609) 384-5223
+      Call (609) 703-2115
     </a>
   );
 }

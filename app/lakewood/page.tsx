@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Lakewood, NJ. Same-day pickups on Clifton Avenue, near Lake Carasaljo and the Cedarbridge Avenue corridor. Lakewood cleanouts, furniture and appliance hauling, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Lakewood, NJ. Same-day pickups on Clifton Avenue, near Lake Carasaljo and the Cedarbridge Avenue corridor. Lakewood cleanouts, furniture and appliance hauling, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

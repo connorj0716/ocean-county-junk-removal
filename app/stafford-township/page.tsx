@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Stafford Township, NJ. Same-day service in Ocean Acres, Manahawkin and Beach Haven West. Stafford Township estate cleanouts and debris hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Stafford Township, NJ. Same-day service in Ocean Acres, Manahawkin and Beach Haven West. Stafford Township estate cleanouts and debris hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

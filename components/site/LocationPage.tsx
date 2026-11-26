@@ -111,11 +111,11 @@ export default function LocationPage({
                 Get a Free Quote
               </a>
               <a
-                href="tel:+16093845223"
+                href="tel:+16097032115"
                 className="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/5 hover:bg-white/10 text-white font-semibold px-6 py-3.5 text-base"
               >
                 <Phone className="h-4 w-4" />
-                (609) 384-5223
+                (609) 703-2115
               </a>
             </div>
           </div>
@@ -206,7 +206,7 @@ export function localBusinessSchema({
     name: "Ocean County Junk Removal",
     description,
     url: `https://oceancountyjunkremoval.com/${slug}`,
-    telephone: "+1-609-384-5223",
+    telephone: "+1-609-703-2115",
     image: "https://oceancountyjunkremoval.com/og.jpg",
     priceRange: "$$",
     address: {

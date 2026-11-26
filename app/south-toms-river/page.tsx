@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in South Toms River, NJ. Same-day pickups off Dover Road and the Route 166 corridor. South Toms River furniture, appliance and rental cleanouts with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in South Toms River, NJ. Same-day pickups off Dover Road and the Route 166 corridor. South Toms River furniture, appliance and rental cleanouts with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

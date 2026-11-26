@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Ocean Acres and Stafford Township, NJ. Same-day furniture, appliance and garage cleanouts off the Route 72 corridor. Upfront pricing, fully insured. Call (609) 384-5223.";
+  "Junk removal in Ocean Acres and Stafford Township, NJ. Same-day furniture, appliance and garage cleanouts off the Route 72 corridor. Upfront pricing, fully insured. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

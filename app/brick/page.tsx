@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Brick, NJ. Same-day pickups on Brick Boulevard, in Herbertsville and along the Metedeconk River. Brick estate cleanouts, furniture and appliance hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Brick, NJ. Same-day pickups on Brick Boulevard, in Herbertsville and along the Metedeconk River. Brick estate cleanouts, furniture and appliance hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

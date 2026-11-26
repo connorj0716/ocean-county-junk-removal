@@ -65,7 +65,7 @@ export default async function StormTownPage({ params }: Props) {
         `Who handles storm debris removal ${town.name} residents need?`,
         `What should I tell you about a storm debris removal ${town.name} job?`,
       ][v],
-      a: `Call (609) 384-5223 with your address, what was damaged and where it is sitting. We are open Mon to Sat, 7am to 7pm.${town.nickname ? ` Calling it ${town.nickname} is fine, we know the area.` : ""}`,
+      a: `Call (609) 703-2115 with your address, what was damaged and where it is sitting. We are open Mon to Sat, 7am to 7pm.${town.nickname ? ` Calling it ${town.nickname} is fine, we know the area.` : ""}`,
     },
   ];
 

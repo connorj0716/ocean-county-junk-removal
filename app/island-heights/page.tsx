@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Island Heights, NJ. Same-day pickups on Central Avenue and the Victorian streets above the river boardwalk. Island Heights estate cleanouts and furniture hauling, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Island Heights, NJ. Same-day pickups on Central Avenue and the Victorian streets above the river boardwalk. Island Heights estate cleanouts and furniture hauling, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

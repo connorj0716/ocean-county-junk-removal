@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Seaside Park, NJ. Same-day pickups along Central Avenue, Bayview Avenue and near Island Beach State Park. Seaside Park furniture and cleanout hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Seaside Park, NJ. Same-day pickups along Central Avenue, Bayview Avenue and near Island Beach State Park. Seaside Park furniture and cleanout hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

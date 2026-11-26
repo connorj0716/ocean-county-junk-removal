@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Seaside Heights, NJ. Same-day pickups off the Boulevard, near Casino Pier and Ocean Terrace. Seaside Heights rental and bar cleanouts with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Seaside Heights, NJ. Same-day pickups off the Boulevard, near Casino Pier and Ocean Terrace. Seaside Heights rental and bar cleanouts with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

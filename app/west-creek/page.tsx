@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in West Creek, NJ. Same-day pickups on Main Street, Dock Road and the Eagleswood back roads. West Creek cleanouts, furniture and appliance hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in West Creek, NJ. Same-day pickups on Main Street, Dock Road and the Eagleswood back roads. West Creek cleanouts, furniture and appliance hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Point Pleasant, NJ. Same-day pickups off Bridge Avenue, near Arnold Avenue and the Manasquan Inlet. Point Pleasant rental cleanouts and furniture hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Point Pleasant, NJ. Same-day pickups off Bridge Avenue, near Arnold Avenue and the Manasquan Inlet. Point Pleasant rental cleanouts and furniture hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

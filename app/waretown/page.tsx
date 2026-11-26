@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Waretown, NJ. Same-day pickups off Route 9, near Wells Mills County Park and the Barnegat Bay lagoons. Waretown furniture, appliance and cleanout hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Waretown, NJ. Same-day pickups off Route 9, near Wells Mills County Park and the Barnegat Bay lagoons. Waretown furniture, appliance and cleanout hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

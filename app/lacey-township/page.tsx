@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Lacey Township, NJ. Same-day pickups in Forked River, along Lacey Road and the Barnegat Bay lagoons. Lacey Township furniture, appliance and estate cleanouts, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Lacey Township, NJ. Same-day pickups in Forked River, along Lacey Road and the Barnegat Bay lagoons. Lacey Township furniture, appliance and estate cleanouts, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

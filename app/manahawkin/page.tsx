@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Manahawkin, NJ. Same-day furniture, appliance and estate cleanouts near Manahawkin Lake, Beach Haven West and the Route 72 corridor. Manahawkin's upfront-priced haulers. Call (609) 384-5223.";
+  "Junk removal in Manahawkin, NJ. Same-day furniture, appliance and estate cleanouts near Manahawkin Lake, Beach Haven West and the Route 72 corridor. Manahawkin's upfront-priced haulers. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

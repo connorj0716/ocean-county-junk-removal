@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Pine Beach, NJ. Same-day pickups along Riverside Drive and the streets near Admiral Farragut Academy. Pine Beach furniture, appliance and estate cleanouts, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Pine Beach, NJ. Same-day pickups along Riverside Drive and the streets near Admiral Farragut Academy. Pine Beach furniture, appliance and estate cleanouts, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

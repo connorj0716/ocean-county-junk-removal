@@ -9,7 +9,7 @@ import { SITE_URL, stormServiceSchema } from "@/lib/storm-schema";
 
 const TITLE = "Storm Debris Removal & Storm Cleanup | Ocean County NJ";
 const DESCRIPTION =
-  "Storm debris removal in Ocean County and LBI: fallen limbs, flood debris, water damaged furniture, fencing and siding hauled. Call (609) 384-5223.";
+  "Storm debris removal in Ocean County and LBI: fallen limbs, flood debris, water damaged furniture, fencing and siding hauled. Call (609) 703-2115.";
 const URL = `${SITE_URL}/storm-debris-removal`;
 
 export const metadata: Metadata = {
@@ -60,7 +60,7 @@ const FAQS = [
   },
   {
     q: "Do you offer junk removal after a storm across Ocean County?",
-    a: "Yes, from mainland towns to the Jersey Shore barrier islands. Call (609) 384-5223, Mon to Sat, 7am to 7pm.",
+    a: "Yes, from mainland towns to the Jersey Shore barrier islands. Call (609) 703-2115, Mon to Sat, 7am to 7pm.",
   },
   {
     q: "Do I need a dumpster for flood debris removal?",

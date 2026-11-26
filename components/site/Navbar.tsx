@@ -28,11 +28,11 @@ export default function Navbar() {
             Storm Debris
           </Link>
           <a
-            href="tel:+16093845223" onClick={() => window.gtag?.("event", "call_click", { event_category: "navbar" })}
+            href="tel:+16097032115" onClick={() => window.gtag?.("event", "call_click", { event_category: "navbar" })}
             className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-orange-400"
           >
             <Phone className="h-4 w-4" />
-            (609) 384-5223
+            (609) 703-2115
           </a>
           <a
             href="#contact"

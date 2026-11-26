@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Beachwood, NJ. Same-day pickups on Beachwood Boulevard, in Pinewald and near Beachwood Beach. Beachwood furniture, appliance and basement cleanouts, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Beachwood, NJ. Same-day pickups on Beachwood Boulevard, in Pinewald and near Beachwood Beach. Beachwood furniture, appliance and basement cleanouts, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

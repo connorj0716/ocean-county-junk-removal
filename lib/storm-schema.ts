@@ -24,7 +24,7 @@ export function stormServiceSchema({
       "@type": "LocalBusiness",
       "@id": "https://oceancountyjunkremoval.com/#business",
       name: "Ocean County Junk Removal",
-      telephone: "+1-609-384-5223",
+      telephone: "+1-609-703-2115",
     },
   };
 }

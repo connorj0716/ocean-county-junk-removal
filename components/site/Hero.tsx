@@ -38,12 +38,12 @@ export default function Hero() {
               Get a Free Quote
             </a>
             <a
-              href="tel:+16093845223"
+              href="tel:+16097032115"
               onClick={() => window.gtag?.("event", "call_click", { event_category: "hero" })}
               className="inline-flex items-center gap-2 rounded-lg bg-white hover:bg-slate-100 text-[#0f2580] font-semibold px-6 py-3.5 text-base transition-transform hover:scale-105"
             >
               <Phone className="h-4 w-4" />
-              (609) 384-5223
+              (609) 703-2115
             </a>
           </motion.div>
 

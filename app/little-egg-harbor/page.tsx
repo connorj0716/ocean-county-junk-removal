@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Little Egg Harbor, NJ. Same-day pickups in Mystic Island, Parkertown and the Radio Road area. Upfront pricing, fully insured. Call (609) 384-5223.";
+  "Junk removal in Little Egg Harbor, NJ. Same-day pickups in Mystic Island, Parkertown and the Radio Road area. Upfront pricing, fully insured. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

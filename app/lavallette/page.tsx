@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Lavallette, NJ. Same-day pickups on Grand Central Avenue and the bayfront streets near the gazebo. Lavallette furniture, appliance and cleanout hauling, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Lavallette, NJ. Same-day pickups on Grand Central Avenue and the bayfront streets near the gazebo. Lavallette furniture, appliance and cleanout hauling, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

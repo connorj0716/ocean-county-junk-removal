@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Ocean Gate, NJ. Same-day pickups on Cape May Avenue, Asbury Avenue and near the Ocean Gate boardwalk. Ocean Gate furniture, appliance and cleanout hauling, upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Ocean Gate, NJ. Same-day pickups on Cape May Avenue, Asbury Avenue and near the Ocean Gate boardwalk. Ocean Gate furniture, appliance and cleanout hauling, upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {

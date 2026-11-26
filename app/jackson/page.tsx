@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage, { localBusinessSchema } from "@/components/site/LocationPage";
 
 const DESCRIPTION =
-  "Junk removal in Jackson, NJ. Same-day pickups near Six Flags Great Adventure, Bennetts Mills and along Whitesville Road. Jackson estate cleanouts and debris hauling with upfront pricing. Call (609) 384-5223.";
+  "Junk removal in Jackson, NJ. Same-day pickups near Six Flags Great Adventure, Bennetts Mills and along Whitesville Road. Jackson estate cleanouts and debris hauling with upfront pricing. Call (609) 703-2115.";
 
 export const metadata: Metadata = {
   title: {
