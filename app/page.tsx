@@ -1,10 +1,30 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/site/Navbar";
+import StormBanner from "@/components/site/StormBanner";
 import Hero from "@/components/site/Hero";
 import Services from "@/components/site/Services";
 import WhyUs from "@/components/site/WhyUs";
 import ServiceArea from "@/components/site/ServiceArea";
 import Contact from "@/components/site/Contact";
 import Footer from "@/components/site/Footer";
+
+const TITLE = "Ocean County Junk Removal & Hauling | Storm Debris Removal LBI";
+const DESCRIPTION =
+  "Ocean County Junk Removal: junk hauling and storm debris removal in Ocean County and LBI, NJ. Toms River, Manahawkin, Brick, Lacey, Stafford, Barnegat.";
+
+export const metadata: Metadata = {
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
+  alternates: { canonical: "https://www.oceancountyjunkremoval.com" },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: "https://www.oceancountyjunkremoval.com",
+    siteName: "Ocean County Junk Removal",
+    locale: "en_US",
+    type: "website",
+  },
+};
 
 const JSON_LD = {
   "@context": "https://schema.org",
@@ -124,6 +144,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
       <Navbar />
+      <StormBanner />
       <Hero />
       <Services />
       <WhyUs />

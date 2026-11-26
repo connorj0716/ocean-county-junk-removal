@@ -1,3 +1,4 @@
+import Link from "next/link";
 import FadeIn from "@/components/FadeIn";
 import {
   Sofa,
@@ -38,6 +39,7 @@ const SERVICES = [
     icon: TreePine,
     title: "Yard Waste & Storm Debris",
     desc: "Branches, brush, fencing and storm cleanup. After every Jersey Shore nor'easter we help homeowners in Lavallette, Seaside, and Ortley Beach clear their yards fast.",
+    link: { href: "/storm-debris-removal", label: "Storm debris removal" },
   },
 ];
 
@@ -76,6 +78,11 @@ export default function Services() {
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
                   {s.desc}
                 </p>
+                {s.link && (
+                  <Link href={s.link.href} className="mt-3 inline-block text-sm font-semibold text-brand-600 underline">
+                    {s.link.label}
+                  </Link>
+                )}
               </article>
             );
           })}

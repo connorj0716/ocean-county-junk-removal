@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { STORM_TOWNS } from "@/lib/storm-towns";
 
 const BASE_URL = "https://www.oceancountyjunkremoval.com";
 
@@ -10,6 +11,12 @@ const routes: Array<{
   priority: number;
 }> = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
+  { path: "/storm-debris-removal", changeFrequency: "weekly", priority: 0.9 },
+  ...STORM_TOWNS.map((t) => ({
+    path: `/storm-debris-removal/${t.slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.8,
+  })),
   { path: "/toms-river", changeFrequency: "monthly", priority: 0.8 },
   { path: "/barnegat", changeFrequency: "monthly", priority: 0.8 },
   { path: "/ocean-acres", changeFrequency: "monthly", priority: 0.8 },

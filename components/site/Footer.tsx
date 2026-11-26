@@ -30,6 +30,7 @@ export default function Footer() {
             <li><a href="#services" className="hover:text-white">Appliance Removal</a></li>
             <li><a href="#services" className="hover:text-white">Estate Cleanouts</a></li>
             <li><a href="#services" className="hover:text-white">Construction Debris</a></li>
+            <li><Link href="/storm-debris-removal" className="hover:text-white">Storm Debris Removal</Link></li>
           </ul>
         </div>
 

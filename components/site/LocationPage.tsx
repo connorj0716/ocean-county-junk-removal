@@ -1,4 +1,6 @@
+import Link from "next/link";
 import Navbar from "@/components/site/Navbar";
+import { stormTownsForJunkPage } from "@/lib/storm-towns";
 import Contact from "@/components/site/Contact";
 import Footer from "@/components/site/Footer";
 import FadeIn, { SlideIn } from "@/components/FadeIn";
@@ -72,6 +74,9 @@ export default function LocationPage({
   localNote,
   jsonLd,
 }: LocationPageProps) {
+  const path = String(jsonLd.url).replace(/^https:\/\/[^/]+/, "");
+  const stormTowns = stormTownsForJunkPage(path);
+
   return (
     <>
       <script
@@ -164,6 +169,17 @@ export default function LocationPage({
           <p className="mt-12 text-base text-slate-600 max-w-3xl leading-relaxed">
             {localNote}
           </p>
+
+          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-brand-600">
+            <li><Link href="/storm-debris-removal" className="underline">Storm debris removal</Link></li>
+            {stormTowns.map((t) => (
+              <li key={t.slug}>
+                <Link href={`/storm-debris-removal/${t.slug}`} className="underline">
+                  {t.name} storm cleanup
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

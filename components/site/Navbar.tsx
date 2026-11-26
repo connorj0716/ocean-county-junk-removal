@@ -16,13 +16,17 @@ export default function Navbar() {
             <div className="text-sm font-black text-[#f47820] uppercase tracking-wide">Junk Removal</div>
           </div>
         </Link>
-        <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-white absolute left-1/2 -translate-x-1/2">
+        <nav className="hidden md:flex items-center gap-4 lg:gap-7 whitespace-nowrap text-sm font-medium text-white absolute left-1/2 -translate-x-1/2">
           <a href="#services" className="hover:text-orange-400">Services</a>
+          <Link href="/storm-debris-removal" className="hover:text-orange-400">Storm Debris</Link>
           <a href="#areas" className="hover:text-orange-400">Service Area</a>
           <a href="#why" className="hover:text-orange-400">Why Us</a>
           <a href="#contact" className="hover:text-orange-400">Contact</a>
         </nav>
         <div className="flex items-center gap-4">
+          <Link href="/storm-debris-removal" className="md:hidden text-sm font-semibold text-white hover:text-orange-400">
+            Storm Debris
+          </Link>
           <a
             href="tel:+16093845223" onClick={() => window.gtag?.("event", "call_click", { event_category: "navbar" })}
             className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-orange-400"
