@@ -17,15 +17,15 @@ export default function Contact() {
         </p>
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           
-            href="tel:+16097032115"
+            href="tel:+16093845223"
             onClick={() => window.gtag?.("event", "call_click", { event_category: "contact" })}
             className="inline-flex items-center justify-center gap-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-lg px-8 py-4 shadow-lg w-full sm:w-auto"
           >
             <Phone className="h-5 w-5" />
-            Call (609) 703-2115
+            Call (609) 384-5223
           </a>
           
-            href="sms:+16097032115"
+            href="sms:+16093845223"
             onClick={() => window.gtag?.("event", "text_click", { event_category: "contact" })}
             className="inline-flex items-center justify-center gap-3 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 text-slate-900 font-bold text-lg px-8 py-4 shadow-sm w-full sm:w-auto"
           >
