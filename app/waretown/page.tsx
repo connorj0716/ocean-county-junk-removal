@@ -7,7 +7,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Waretown Junk Removal | Fast, Affordable | Ocean County Junk Removal",
+      "Junk Removal in Waretown, NJ | Ocean County",
   },
   description: DESCRIPTION,
   openGraph: {

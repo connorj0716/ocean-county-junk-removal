@@ -7,7 +7,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Barnegat NJ Junk Removal | Fast, Affordable | Ocean County Junk Removal",
+      "Junk Removal in Barnegat, NJ | Ocean County",
   },
   description: DESCRIPTION,
   openGraph: {
