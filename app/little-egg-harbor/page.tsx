@@ -7,7 +7,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Little Egg Harbor NJ Junk Removal | Fast, Affordable | Ocean County Junk Removal",
+      "Junk Removal in Little Egg Harbor, NJ | Ocean County",
   },
   description: DESCRIPTION,
   openGraph: {

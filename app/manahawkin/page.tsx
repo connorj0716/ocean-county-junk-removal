@@ -7,7 +7,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Manahawkin Junk Removal | Fast, Affordable | Ocean County Junk Removal",
+      "Junk Removal in Manahawkin, NJ | Ocean County",
   },
   description: DESCRIPTION,
   openGraph: {

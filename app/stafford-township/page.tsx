@@ -7,7 +7,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Stafford Township Junk Removal | Fast, Affordable | Ocean County Junk Removal",
+      "Junk Removal in Stafford Township, NJ | Ocean County",
   },
   description: DESCRIPTION,
   openGraph: {
